@@ -11,7 +11,7 @@
 iOSアプリ:α版 0.1.7
 
 ## ロードマップ
-これから先に追加予定の機能です。 [コチラから。](https://bitbucket.org/goodtiming/goodtiming-support/wiki/Roadmap)
+これから先に追加予定の機能です。 [コチラから。](https://github.com/GoodTiming-Support/goodtiming-support/wiki/Roadmap)
 
 ## その他注意点
 * Webサイトについて外部公開されており特に制限をしておりませんが、まだテスト版のためSNSでのシェアや紹介などはお控えください。
