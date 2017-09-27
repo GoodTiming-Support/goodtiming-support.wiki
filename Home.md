@@ -8,7 +8,7 @@
 * iOSアプリ：TestFlight（テスト用の配布方法）にて一部の方に送信いたします。
 
 ## 最新バージョン
-iOSアプリ:α版 0.1.10
+iOSアプリ:α版 0.1.11
 
 ## ロードマップ
 これから先に追加予定の機能です。 [コチラから。](https://github.com/GoodTiming-Support/goodtiming-support/wiki/Roadmap)
@@ -42,7 +42,7 @@ support@goodtiming.jp
 リリースノート
 
 ----
-## iOSアプリ:α版 0.1.10
+## iOSアプリ:α版 0.1.11
 ### リリース日
 2017年9月27日
 
